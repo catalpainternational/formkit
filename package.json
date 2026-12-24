@@ -27,7 +27,7 @@
     "@vue/eslint-config-typescript": "^7.0.0",
     "@vue/test-utils": "^2.2.10",
     "autoprefixer": "^10.4.0",
-    "axios": "^0.26.0",
+    "axios": "^0.36.0",
     "cac": "^6.7.3",
     "chalk": "^4.1.1",
     "clipboardy": "^3.0.0",
